@@ -1,0 +1,96 @@
+h1. Edge Cases
+
+h2. Italic Inside List Item
+
+* _Hello_ world
+
+h2. Bold and Italic Combined
+
+*_bold italic_* text in a sentence.
+
+h2. Empty List Items
+
+* First item
+*
+* Third item
+
+h2. Table With Empty Cells
+
+||Name||Value||
+|alpha| |
+| |beta|
+
+h2. Code Block Without Language
+
+{code}
+raw output here
+no syntax highlighting
+{code}
+
+h2. Deeply Nested Mixed List
+
+# Top level ordered
+#* Nested unordered
+#*# Deep ordered item
+#*# Another deep item
+#* Back to unordered
+# Second top level
+
+h2. Adjacent Formatting
+
+*bold* and _italic_ on the same line.
+
+h2. Link Where Text Matches URL
+
+[https://example.com]
+
+h2. Multiple Paragraphs
+
+First paragraph stands on its own.
+
+Second paragraph after a blank line.
+
+Third paragraph with *bold* and {{code}} inline.
+
+h2. Hard Line Break
+
+First line\\second line after a hard break.
+
+h2. Jira-Only Elements
+
+h3. Underline
+
++underlined text+ here.
+
+h3. Superscript and Subscript
+
+Water is H~2~O and x^2^ is x squared.
+
+h3. Color
+
+{color:red}warning message{color} shown to users.
+
+h3. Panel
+
+{panel:title=Note}
+Remember to save your work before closing the editor.
+{panel}
+
+h3. Mention
+
+Assigned to [~john.doe] for review.
+
+h3. Noformat
+
+{noformat}
+This content is rendered exactly as written.
+No *formatting* is applied.
+{noformat}
+
+h3. Single-Line Blockquote
+
+bq. This is a single-line blockquote using bq syntax.
+
+h3. Unknown Macro
+
+Build {status:color=green} is passing.

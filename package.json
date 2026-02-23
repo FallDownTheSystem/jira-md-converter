@@ -1,0 +1,52 @@
+{
+	"name": "@falldownthesystem/jira-md-converter",
+	"version": "0.1.0",
+	"description": "CLI tool to convert between Markdown and Jira wiki markup",
+	"type": "module",
+	"bin": {
+		"jmc": "src/index.js"
+	},
+	"exports": {
+		".": {
+			"import": "./src/converters/md-to-jira.js"
+		},
+		"./md-to-jira": {
+			"import": "./src/converters/md-to-jira.js"
+		},
+		"./jira-to-md": {
+			"import": "./src/converters/jira-to-md.js"
+		}
+	},
+	"files": [
+		"src/"
+	],
+	"scripts": {
+		"start": "node src/index.js",
+		"test": "node --test test/**/*.test.js",
+		"prepublishOnly": "npm test"
+	},
+	"keywords": [
+		"cli",
+		"markdown",
+		"jira",
+		"converter",
+		"wiki-markup"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/FallDownTheSystem/jira-md-converter.git"
+	},
+	"author": "FallDownTheSystem",
+	"license": "ISC",
+	"engines": {
+		"node": ">=18"
+	},
+	"dependencies": {
+		"commander": "^14.0.3",
+		"picocolors": "^1.1.1",
+		"remark-gfm": "^4.0.1",
+		"remark-parse": "^11.0.0",
+		"unified": "^11.0.5",
+		"unist-util-visit": "^5.1.0"
+	}
+}

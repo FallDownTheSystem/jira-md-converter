@@ -1,0 +1,40 @@
+h1. Getting Started
+
+h2. Installation
+
+h3. Prerequisites
+
+You need *Node.js* version 18 or later, _npm_ for package management, and -Python 2- is no longer required. Run {{node \-\-version}} to verify your setup.
+
+{code:js}
+const config = require('./config');
+const app = createApp(config);
+app.listen(3000);
+{code}
+
+Read the [official guide|https://example.com/docs] for more details or visit [https://example.com] for the homepage.
+
+!https://example.com/logo.png!
+
+* Clone the repository
+* Install dependencies
+* Start the development server
+
+# Run the test suite
+# Check the coverage report
+# Fix any failing tests
+
+* Set up the environment
+** Configure the database
+** Configure the cache layer
+* Deploy the application
+
+||Command||Description||
+|npm start|Launch the *development* server|
+|npm test|Run all unit tests|
+
+{quote}
+Always back up your configuration before upgrading to a new major version.
+{quote}
+
+----
